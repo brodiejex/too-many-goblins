@@ -13,7 +13,12 @@
   // Relay servers (TURN) carry the game when two devices can't connect directly,
   // which is common between different networks. Put them here as
   // { urls, username, credential }. With none listed, only direct links work.
-  const RELAY_SERVERS = [];
+  const RELAY_SERVERS = [
+    { urls: 'turn:global.relay.metered.ca:80', username: '76ccc332b2e79fad6c657245', credential: '0W7cA5Z2R5yLszvM' },
+    { urls: 'turn:global.relay.metered.ca:80?transport=tcp', username: '76ccc332b2e79fad6c657245', credential: '0W7cA5Z2R5yLszvM' },
+    { urls: 'turn:global.relay.metered.ca:443', username: '76ccc332b2e79fad6c657245', credential: '0W7cA5Z2R5yLszvM' },
+    { urls: 'turns:global.relay.metered.ca:443?transport=tcp', username: '76ccc332b2e79fad6c657245', credential: '0W7cA5Z2R5yLszvM' },
+  ];
 
   function peerOptions() {
     if (!RELAY_SERVERS.length) return {};
